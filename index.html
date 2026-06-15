@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMPRO | Sistem Monitoring Proyek Mahasiswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="landing-page">
+  <header class="site-header">
+    <nav class="container navbar">
+      <a class="brand" href="index.html" aria-label="SIMPRO">
+        <img src="assets/simpro-logo.png" alt="SIMPRO">
+      </a>
+      <button class="nav-toggle" aria-label="Buka menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-menu">
+        <a class="nav-pill active" href="#beranda"><i class="fa-solid fa-house"></i> Beranda</a>
+        <a class="nav-pill" href="#tentang"><i class="fa-solid fa-circle-info"></i> Tentang</a>
+        <a class="nav-login" href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero landing-hero">
+      <div class="container hero-grid landing-hero-grid">
+        <div class="hero-copy">
+          <p class="label">Sistem monitoring akademik</p>
+          <h1>Sistem Monitoring Proyek Mahasiswa</h1>
+          <p class="hero-text">SIMPRO membantu dosen melihat progres kelompok, memeriksa evidence, dan memberi review tanpa menunggu laporan manual yang tersebar di banyak tempat.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="login.html">Masuk ke Sistem</a>
+            <a class="btn btn-secondary" href="#tentang">Tentang SIMPRO</a>
+          </div>
+          <div class="hero-points" aria-label="Fitur ringkas SIMPRO">
+            <span><i class="fa-regular fa-calendar-check"></i> Timeline</span>
+            <span><i class="fa-regular fa-file-lines"></i> Evidence</span>
+            <span><i class="fa-regular fa-comments"></i> Review</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section about-section">
+      <div class="container about-panel">
+        <div class="about-copy">
+          <p class="label">Tentang SIMPRO</p>
+          <h2>Ruang kerja sederhana untuk memantau proyek mahasiswa.</h2>
+          <p>SIMPRO membantu proses bimbingan kelompok menjadi lebih tertata. Dosen dapat melihat perkembangan tugas, memeriksa bukti pengerjaan, dan memberi keputusan review dari satu tempat yang mudah dibaca.</p>
+          <p class="about-note">Fokusnya bukan menambah pekerjaan administrasi, tetapi membuat progres yang sudah berjalan menjadi lebih terlihat.</p>
+        </div>
+        <div class="about-list">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Timeline terlihat jelas</h3>
+              <p>Setiap tugas memiliki deadline dan status, sehingga kelompok yang belum bergerak cepat terdeteksi.</p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Bukti pengerjaan tersimpan</h3>
+              <p>Mahasiswa mengirim deskripsi dan tautan evidence tanpa tercecer di chat atau dokumen terpisah.</p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Review mudah ditelusuri</h3>
+              <p>Catatan disetujui atau revisi tersimpan per submission, sehingga evaluasi akhir lebih objektif.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer landing-footer">
+    <div class="container footer-inner">
+      <div class="footer-identity">
+        <div class="footer-brand">
+          <img src="assets/simpro-logo.png" alt="SIMPRO">
+        </div>
+        <p>Sistem sederhana untuk memantau progres, evidence, dan review proyek mahasiswa.</p>
+      </div>
+      <div class="footer-meta">
+        <strong>&copy; 2025 Informatics Research Center NG25</strong>
+        <span>All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

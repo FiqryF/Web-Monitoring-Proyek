@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Dosen | SIMPRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="app-page">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand sidebar-logo" href="index.html"><img src="assets/simpro-logo.png" alt="SIMPRO"></a>
+    <nav class="sidebar-nav">
+      <a class="active" href="#" data-view-target="dsn-dashboard">Dashboard</a>
+      <a href="#" data-view-target="dsn-proyek">Proyek</a>
+      <a href="#" data-view-target="dsn-kelompok">Kelompok</a>
+      <a href="#" data-view-target="dsn-timeline">Timeline</a>
+      <a href="#" data-view-target="dsn-review">Review</a>
+      <a href="#" data-view-target="dsn-pengaturan">Pengaturan</a>
+    </nav>
+  </aside>
+
+  <main class="app-main">
+    <header class="topbar">
+      <button class="sidebar-toggle" aria-label="Buka sidebar"><i class="fa-solid fa-bars"></i></button>
+      <div>
+        <p>Dosen pembimbing</p>
+        <h1>Dr. Aditya Nugroho</h1>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-secondary">Export ringkasan</button>
+        <button class="btn btn-quiet logout-btn">Logout</button>
+      </div>
+    </header>
+
+    <div class="view-panel active" data-view="dsn-dashboard">
+      <section class="content-section">
+        <div class="section-title">
+          <div>
+            <p class="label">Monitoring Overview</p>
+            <h2>Kelompok proyek aktif</h2>
+            <p class="section-desc">Pantau posisi progres tiap kelompok sebelum sesi bimbingan berikutnya.</p>
+          </div>
+        </div>
+        <div class="summary-grid">
+          <article><strong>4</strong><span>Kelompok aktif</span></article>
+          <article><strong>7</strong><span>Submission menunggu</span></article>
+          <article><strong>68%</strong><span>Rata-rata progress</span></article>
+        </div>
+      </section>
+    </div>
+
+    <div class="view-panel" data-view="dsn-proyek">
+      <section class="content-section">
+        <div class="section-title"><div><p class="label">Proyek</p><h2>Daftar proyek bimbingan</h2><p class="section-desc">Contoh tampilan pengelolaan proyek yang sedang aktif.</p></div></div>
+        <div class="task-list">
+          <article class="task-item"><div><h3>Sistem Informasi Inventaris Laboratorium</h3><p>4 mahasiswa - RPL-03</p></div><span class="badge" data-status="Review">Review</span><button class="btn btn-quiet">Detail</button></article>
+          <article class="task-item"><div><h3>Aplikasi Presensi Berbasis QR</h3><p>5 mahasiswa - RPL-07</p></div><span class="badge" data-status="Revisi">Revisi</span><button class="btn btn-quiet">Detail</button></article>
+          <article class="task-item"><div><h3>Dashboard Monitoring Magang</h3><p>3 mahasiswa - RPL-12</p></div><span class="badge" data-status="Belum">Belum</span><button class="btn btn-quiet">Detail</button></article>
+        </div>
+      </section>
+    </div>
+
+    <div class="view-panel" data-view="dsn-kelompok">
+      <section class="content-section">
+        <div class="section-title"><div><p class="label">Kelompok</p><h2>Monitoring kelompok</h2><p class="section-desc">Tabel ringkas untuk melihat progress semua kelompok.</p></div></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Kelompok</th><th>Anggota</th><th>Proyek</th><th>Progress</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>RPL-03</td><td>4 mahasiswa</td><td>Sistem Informasi Inventaris Laboratorium</td><td><div class="table-progress"><span style="width: 68%"></span></div></td><td><span class="badge" data-status="Review">Review</span></td></tr>
+              <tr><td>RPL-07</td><td>5 mahasiswa</td><td>Aplikasi Presensi Berbasis QR</td><td><div class="table-progress"><span style="width: 54%"></span></div></td><td><span class="badge" data-status="Revisi">Revisi</span></td></tr>
+              <tr><td>RPL-11</td><td>4 mahasiswa</td><td>Website Manajemen Kegiatan Himpunan</td><td><div class="table-progress"><span style="width: 81%"></span></div></td><td><span class="badge" data-status="Selesai">Selesai</span></td></tr>
+              <tr><td>RPL-12</td><td>3 mahasiswa</td><td>Dashboard Monitoring Magang</td><td><div class="table-progress"><span style="width: 35%"></span></div></td><td><span class="badge" data-status="Belum">Belum</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <div class="view-panel" data-view="dsn-timeline">
+      <section class="content-section">
+        <div class="section-title"><div><p class="label">Timeline</p><h2>Timeline tugas semua kelompok</h2><p class="section-desc">Contoh daftar milestone yang dapat dipantau dosen.</p></div></div>
+        <div class="task-list">
+          <article class="task-item"><div><h3>Pengumpulan analisis kebutuhan</h3><p>Semua kelompok - 20 Juni 2026</p></div><span class="badge" data-status="Selesai">Selesai</span><button class="btn btn-quiet">Atur</button></article>
+          <article class="task-item"><div><h3>Review desain database</h3><p>Semua kelompok - 24 Juni 2026</p></div><span class="badge" data-status="Review">Review</span><button class="btn btn-quiet">Atur</button></article>
+          <article class="task-item"><div><h3>Demo modul inti</h3><p>Semua kelompok - 7 Juli 2026</p></div><span class="badge" data-status="Belum">Belum</span><button class="btn btn-quiet">Atur</button></article>
+        </div>
+      </section>
+    </div>
+
+    <div class="view-panel" data-view="dsn-review">
+      <section class="content-section">
+        <div class="section-title"><div><p class="label">Review</p><h2>Submission terbaru</h2><p class="section-desc">Daftar evidence yang membutuhkan keputusan atau feedback singkat.</p></div></div>
+        <div class="review-list">
+          <article class="review-item"><div><h3>RPL-03</h3><p>Perancangan database dan ERD</p></div><span>15 Juni 2026</span><a href="#">Link Bukti</a><div class="review-actions"><button class="btn btn-quiet approve-btn">Setujui</button><button class="btn btn-quiet revise-btn">Revisi</button></div></article>
+          <article class="review-item"><div><h3>RPL-07</h3><p>Prototype halaman presensi</p></div><span>14 Juni 2026</span><a href="#">Link Bukti</a><div class="review-actions"><button class="btn btn-quiet approve-btn">Setujui</button><button class="btn btn-quiet revise-btn">Revisi</button></div></article>
+          <article class="review-item"><div><h3>RPL-11</h3><p>Testing modul manajemen acara</p></div><span>13 Juni 2026</span><a href="#">Link Bukti</a><div class="review-actions"><button class="btn btn-quiet approve-btn">Setujui</button><button class="btn btn-quiet revise-btn">Revisi</button></div></article>
+        </div>
+      </section>
+    </div>
+
+    <div class="view-panel" data-view="dsn-pengaturan">
+      <section class="content-section">
+        <div class="section-title"><div><p class="label">Pengaturan</p><h2>Preferensi monitoring</h2><p class="section-desc">Contoh pengaturan sederhana untuk kebutuhan dosen.</p></div></div>
+        <div class="detail-grid">
+          <div><span>Notifikasi Review</span><strong>Aktif</strong></div>
+          <div><span>Format Deadline</span><strong>Hari dan tanggal</strong></div>
+          <div><span>Mode Review</span><strong>Per submission</strong></div>
+          <div><span>Export</span><strong>CSV dan PDF</strong></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

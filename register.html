@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | SIMPRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout auth-centered">
+    <section class="auth-panel">
+      <form id="registerForm" class="form-card auth-card register-card">
+        <div class="auth-top">
+          <a class="auth-back" href="index.html" aria-label="Kembali ke beranda"><i class="fa-solid fa-arrow-left"></i></a>
+          <a class="brand auth-logo" href="index.html">
+            <img src="assets/simpro-logo.png" alt="SIMPRO">
+          </a>
+        </div>
+        <div class="form-head auth-greeting">
+          <span>Hi,</span>
+          <h1>Create account</h1>
+          <p>Daftarkan identitas akademik untuk mulai menggunakan SIMPRO.</p>
+        </div>
+        <label>
+          <span>Nama lengkap</span>
+          <div class="input-control">
+            <i class="fa-regular fa-user"></i>
+            <input type="text" placeholder="Nama lengkap" required>
+          </div>
+        </label>
+        <label>
+          <span>NIM</span>
+          <div class="input-control">
+            <i class="fa-regular fa-id-badge"></i>
+            <input type="text" placeholder="Contoh: 714240001" required>
+          </div>
+        </label>
+        <label>
+          <span>Email</span>
+          <div class="input-control">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" placeholder="nama@kampus.ac.id" required>
+          </div>
+        </label>
+        <label>
+          <span>Password</span>
+          <div class="input-control">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" placeholder="Buat password" required>
+          </div>
+        </label>
+        <label>
+          <span>Konfirmasi password</span>
+          <div class="input-control">
+            <i class="fa-solid fa-shield-halved"></i>
+            <input type="password" placeholder="Ulangi password" required>
+          </div>
+        </label>
+        <button class="btn btn-primary" type="submit">Daftar</button>
+        <p class="form-link">Sudah punya akun? <a href="login.html">Login</a></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

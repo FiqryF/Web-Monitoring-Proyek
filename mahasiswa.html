@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Mahasiswa | SIMPRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="mahasiswa.css">
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+</head>
+
+<body class="app-page mahasiswa-page">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand sidebar-logo" href="index.html">
+      <img src="assets/simpro-logo.png" alt="SIMPRO">
+    </a>
+    <nav class="sidebar-nav">
+      <a class="active" href="#" data-view-target="mhs-dashboard"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a href="#" data-view-target="mhs-proyek"><i class="fa-solid fa-folder-open"></i> Proyek Saya</a>
+      <a href="#" data-view-target="mhs-timeline"><i class="fa-solid fa-timeline"></i> Timeline</a>
+      <a href="#" data-view-target="mhs-submission"><i class="fa-solid fa-cloud-arrow-up"></i> Submission</a>
+      <a href="#" data-view-target="mhs-profil"><i class="fa-solid fa-user"></i> Profil</a>
+    </nav>
+  </aside>
+
+  <main class="app-main">
+    <header class="student-topbar">
+      <div class="student-header-copy">
+        <p>Dashboard Mahasiswa</p>
+        <h1>Halo, Rani Prameswari</h1>
+        <div class="student-header-meta">
+          <span>NIM 2211501023</span>
+          <span>Kelas TI-6B</span>
+          <span>Kelompok RPL-03</span>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="student-profile topbar-profile" aria-label="Profil Rani Prameswari">
+          <img src="assets/hero-bimbingan.png" alt="Foto profil Rani Prameswari">
+        </button>
+      </div>
+    </header>
+
+    <div class="view-panel active" data-view="mhs-dashboard">
+      <div class="dashboard-grid">
+        <div class="left-col">
+          <div class="progress-banner card">
+            <h2>Sistem Informasi Inventaris Laboratorium</h2>
+            <p>Fase saat ini: implementasi fitur inti dan penyesuaian feedback pembimbing.</p>
+            <div class="progress-stats">
+              <div class="progress-circle-wrap">
+                <span>68%</span>
+              </div>
+              <div class="progress-info">
+                <div>Progress Proyek Kelompok</div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card priority-card">
+            <div class="card-header">
+              <h2>Tugas Prioritas</h2>
+              <button class="btn btn-quiet btn-small">Lihat Semua</button>
+            </div>
+            <div class="task-list-modern">
+              <div class="task-item-modern">
+                <div class="task-info-modern">
+                  <h3>Analisis kebutuhan pengguna</h3>
+                  <p><i class="fa-regular fa-clock"></i> 20 Juni 2026</p>
+                </div>
+                <div class="task-actions-modern">
+                  <span class="badge" data-status="Selesai">Selesai</span>
+                  <button class="btn-icon detail-btn" data-task="Analisis kebutuhan pengguna" title="Detail"><i
+                      class="fa-solid fa-chevron-right"></i></button>
+                </div>
+              </div>
+              <div class="task-item-modern">
+                <div class="task-info-modern">
+                  <h3>Perancangan database dan ERD</h3>
+                  <p><i class="fa-regular fa-clock"></i> 24 Juni 2026</p>
+                </div>
+                <div class="task-actions-modern">
+                  <span class="badge" data-status="Review">Review</span>
+                  <button class="btn-icon detail-btn" data-task="Perancangan database dan ERD" title="Detail"><i
+                      class="fa-solid fa-chevron-right"></i></button>
+                </div>
+              </div>
+              <div class="task-item-modern task-item-danger">
+                <div class="task-info-modern">
+                  <h3>Implementasi modul autentikasi</h3>
+                  <p><i class="fa-regular fa-clock"></i> 30 Juni 2026</p>
+                </div>
+                <div class="task-actions-modern">
+                  <span class="badge" data-status="Revisi">Revisi</span>
+                  <button class="btn-icon detail-btn" data-task="Implementasi modul autentikasi" title="Detail"><i
+                      class="fa-solid fa-chevron-right"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right-col">
+          <div class="card calendar-modern">
+            <div class="card-header" style="margin-bottom: 10px;">
+              <h2>Kalender Proyek</h2>
+            </div>
+            <div id="studentCalendar" style="min-height: 350px;"></div>
+            <div class="agenda-modern">
+              <p class="label agenda-title">Agenda Terdekat</p>
+              <div class="agenda-item">
+                <div class="agenda-date">
+                  <strong>20</strong>
+                  <span>Jun</span>
+                </div>
+                <div class="agenda-desc">Analisis kebutuhan pengguna</div>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-date">
+                  <strong>24</strong>
+                  <span>Jun</span>
+                </div>
+                <div class="agenda-desc">Perancangan database & ERD</div>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-date">
+                  <strong>30</strong>
+                  <span>Jun</span>
+                </div>
+                <div class="agenda-desc">Modul autentikasi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyek Saya -->
+    <div class="view-panel" data-view="mhs-proyek">
+      <div class="card">
+        <div class="card-header">
+          <h2>Informasi Proyek Kelompok</h2>
+        </div>
+        <div class="detail-grid-modern">
+          <div class="detail-item-modern">
+            <span>Nama Proyek</span>
+            <strong>Sistem Informasi Inventaris Laboratorium</strong>
+          </div>
+          <div class="detail-item-modern">
+            <span>Dosen Pembimbing</span>
+            <strong>Dr. Aditya Nugroho</strong>
+          </div>
+          <div class="detail-item-modern">
+            <span>Kelompok</span>
+            <strong>RPL-03</strong>
+          </div>
+          <div class="detail-item-modern">
+            <span>Periode</span>
+            <strong>Mei - Juli 2026</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="view-panel" data-view="mhs-timeline">
+      <div class="card">
+        <div class="card-header">
+          <h2>Timeline & Tugas Proyek</h2>
+        </div>
+        <div class="task-list-modern">
+          <div class="task-item-modern">
+            <div class="task-info-modern">
+              <h3>Analisis kebutuhan pengguna</h3>
+              <p><i class="fa-regular fa-clock"></i> 20 Juni 2026</p>
+            </div>
+            <div class="task-actions-modern">
+              <span class="badge" data-status="Selesai">Selesai</span>
+              <button class="btn btn-quiet detail-btn" data-task="Analisis kebutuhan pengguna">Kirim Bukti</button>
+            </div>
+          </div>
+          <div class="task-item-modern">
+            <div class="task-info-modern">
+              <h3>Perancangan database dan ERD</h3>
+              <p><i class="fa-regular fa-clock"></i> 24 Juni 2026</p>
+            </div>
+            <div class="task-actions-modern">
+              <span class="badge" data-status="Review">Review</span>
+              <button class="btn btn-quiet detail-btn" data-task="Perancangan database dan ERD">Update Bukti</button>
+            </div>
+          </div>
+          <div class="task-item-modern">
+            <div class="task-info-modern">
+              <h3>Implementasi modul autentikasi</h3>
+              <p><i class="fa-regular fa-clock"></i> 30 Juni 2026</p>
+            </div>
+            <div class="task-actions-modern">
+              <span class="badge" data-status="Revisi">Revisi</span>
+              <button class="btn btn-primary detail-btn" data-task="Implementasi modul autentikasi">Revisi
+                Bukti</button>
+            </div>
+          </div>
+          <div class="task-item-modern">
+            <div class="task-info-modern">
+              <h3>Integrasi dashboard monitoring</h3>
+              <p><i class="fa-regular fa-clock"></i> 7 Juli 2026</p>
+            </div>
+            <div class="task-actions-modern">
+              <span class="badge" data-status="Belum">Belum</span>
+              <button class="btn btn-primary detail-btn" data-task="Integrasi dashboard monitoring">Kirim Bukti</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Submission -->
+    <div class="view-panel" data-view="mhs-submission">
+      <div class="card">
+        <div class="card-header">
+          <h2>Riwayat Pengumpulan Bukti</h2>
+        </div>
+        <div class="task-list-modern">
+          <div class="task-item-modern">
+            <div class="task-info-modern">
+              <h3>ERD dan rancangan tabel</h3>
+              <p><i class="fa-solid fa-calendar-check"></i> Dikirim 15 Juni 2026</p>
+            </div>
+            <div class="task-actions-modern">
+              <span class="badge" data-status="Review">Review</span>
+              <a href="#" class="btn btn-quiet">Lihat Tautan</a>
+            </div>
+          </div>
+          <div class="task-item-modern">
+            <div class="task-info-modern">
+              <h3>Dokumen kebutuhan pengguna</h3>
+              <p><i class="fa-solid fa-calendar-check"></i> Dikirim 11 Juni 2026</p>
+            </div>
+            <div class="task-actions-modern">
+              <span class="badge" data-status="Selesai">Selesai</span>
+              <a href="#" class="btn btn-quiet">Lihat Tautan</a>
+            </div>
+          </div>
+          <div class="task-item-modern">
+            <div class="task-info-modern">
+              <h3>Prototype halaman login</h3>
+              <p><i class="fa-solid fa-calendar-check"></i> Dikirim 8 Juni 2026</p>
+            </div>
+            <div class="task-actions-modern">
+              <span class="badge" data-status="Revisi">Revisi</span>
+              <a href="#" class="btn btn-quiet">Lihat Tautan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profil -->
+    <div class="view-panel" data-view="mhs-profil">
+      <div class="card">
+        <div class="card-header">
+          <h2>Data Mahasiswa</h2>
+        </div>
+        <div class="detail-grid-modern">
+          <div class="detail-item-modern">
+            <span>Nama</span>
+            <strong>Rani Prameswari</strong>
+          </div>
+          <div class="detail-item-modern">
+            <span>NIM</span>
+            <strong>2211501023</strong>
+          </div>
+          <div class="detail-item-modern">
+            <span>Email</span>
+            <strong>rani.prameswari@kampus.ac.id</strong>
+          </div>
+          <div class="detail-item-modern">
+            <span>Role</span>
+            <strong>Mahasiswa</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal" id="submissionModal" aria-hidden="true">
+    <div class="modal-panel card">
+      <div class="modal-head">
+        <div>
+          <p class="label modal-label">Submission</p>
+          <h2 id="modalTaskTitle" class="modal-title">Detail Tugas</h2>
+        </div>
+        <button class="btn-icon modal-close" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="submissionForm" class="submission-form">
+        <div class="form-field">
+          <label>Deskripsi Progress</label>
+          <textarea placeholder="Tuliskan progres yang sudah dikerjakan..." required></textarea>
+        </div>
+        <div class="form-field">
+          <label>Link Bukti (Gdrive, Figma, Github, dll)</label>
+          <input type="url" placeholder="https://..." required>
+        </div>
+        <div class="form-field form-field-last">
+          <label>Tanggal Submit</label>
+          <input type="date" required>
+        </div>
+        <button class="btn btn-primary submit-full" type="submit">Kirim Progress</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var calendarEl = document.getElementById('studentCalendar');
+      if (calendarEl) {
+        var calendar = new FullCalendar.Calendar(calendarEl, {
+          initialView: 'dayGridMonth',
+          headerToolbar: {
+            left: 'prev,next',
+            center: 'title',
+            right: 'today'
+          },
+          events: [
+            {
+              title: 'Analisis Kebutuhan',
+              start: '2026-06-20',
+              color: '#2563EB'
+            },
+            {
+              title: 'Perancangan ERD',
+              start: '2026-06-24',
+              color: '#F59E0B'
+            },
+            {
+              title: 'Modul Autentikasi',
+              start: '2026-06-30',
+              color: '#EF4444'
+            }
+          ],
+          height: 'auto',
+          contentHeight: 380,
+          buttonText: {
+            today: 'Hari Ini'
+          },
+          locale: 'id'
+        });
+        calendar.render();
+      }
+    });
+  </script>
+</body>
+
+</html>
